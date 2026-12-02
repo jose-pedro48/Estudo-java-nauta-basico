@@ -13,13 +13,13 @@ public class Exercicio4 {
         System.out.println("Digite o terceiro número: ");
         int numero3 = input.nextInt();
 
-        if(numero1 > numero2 && numero1 > numero3){
+        if (numero1 > numero2 && numero1 > numero3) {
             System.out.println("O primeiro número é o maior ");
-        }else if(numero2 > numero1 && numero2 > numero3){
+        } else if (numero2 > numero1 && numero2 > numero3) {
             System.out.println("O segundo número é o maior ");
-        }else if(numero3 > numero1 && numero3 > numero2){
+        } else if (numero3 > numero1 && numero3 > numero2) {
             System.out.println("O terceiro número é o maior ");
-        }else{
+        } else {
             System.out.println("Não tem número maior ");
         }
 

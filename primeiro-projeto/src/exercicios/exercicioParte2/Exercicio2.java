@@ -10,9 +10,9 @@ public class Exercicio2 {
         int numero = input.nextInt();
 
 
-        if(numero % 2 == 0){
+        if (numero % 2 == 0) {
             System.out.println("O número é par ");
-        }else{
+        } else {
             System.out.println("O número é impar ");
         }
 

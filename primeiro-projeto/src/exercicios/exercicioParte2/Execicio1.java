@@ -12,11 +12,11 @@ public class Execicio1 {
         System.out.println("Segundo número: ");
         int segundo = input.nextInt();
 
-        if(primeiro > segundo){
+        if (primeiro > segundo) {
             System.out.println("O primeiro número é maior: ");
-        }else if(primeiro < segundo){
+        } else if (primeiro < segundo) {
             System.out.println("O segundo número e maior");
-        }else {
+        } else {
             System.out.println("Os números são iguais");
         }
 

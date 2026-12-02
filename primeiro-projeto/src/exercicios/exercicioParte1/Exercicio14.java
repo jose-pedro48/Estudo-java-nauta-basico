@@ -16,7 +16,7 @@ public class Exercicio14 {
         double pesoFinal = peso / (altura * altura);
 
         //Mostrando ao usuário o resultado formatado as casas decimais na saída
-        System.out.println("O seu IMC é: " +  String.format("%.2f", pesoFinal) );
+        System.out.println("O seu IMC é: " + String.format("%.2f", pesoFinal));
 
         entrada.close();
 

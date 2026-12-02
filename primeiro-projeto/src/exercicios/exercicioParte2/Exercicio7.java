@@ -9,10 +9,10 @@ public class Exercicio7 {
         System.out.println("Digite o ano: ");
         int ano = input.nextInt();
 
-        boolean bissexto = (ano % 4 == 0 && ano % 100 != 0 || ano % 400 == 0);
-        if(bissexto){
+        boolean bissexto = (ano % 4 == 0 && ano % 100 != 0) || (ano % 400 == 0);
+        if (bissexto) {
             System.out.println("Bissexto " + ano);
-        }else{
+        } else {
             System.out.println("Nao é Bissexto " + ano);
         }
 

@@ -11,11 +11,11 @@ public class Exercicio5 {
         System.out.println("Digite a segundo nota: ");
         float nota2 = input.nextFloat();
 
-        double resultado = (nota+nota2)/2;
+        double resultado = (nota + nota2) / 2;
 
-        if(resultado >= 7){
+        if (resultado >= 7) {
             System.out.println("Aprovado ");
-        }else{
+        } else {
             System.out.println("Reprovado ");
         }
 

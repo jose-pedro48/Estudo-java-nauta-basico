@@ -15,7 +15,7 @@ public class Exercicio4 {
 
         DecimalFormat celsiusParaFahrenheit = new DecimalFormat("#.#");
         System.out.println("Converter grau célsius para fahrenheit: "
-                + celsiusParaFahrenheit.format(fahrenheit )+ " gF");
+                + celsiusParaFahrenheit.format(fahrenheit) + " gF");
 
         //System.out.printf("A temperatura convertida de célsius para fahrenheit: %.1f", fahrenheit );
 

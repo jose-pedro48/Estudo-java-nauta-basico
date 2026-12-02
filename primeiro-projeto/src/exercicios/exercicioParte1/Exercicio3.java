@@ -18,7 +18,7 @@ public class Exercicio3 {
         // linguagem, país e números com milhar, centena e dezenas... independente do computador
         DecimalFormatSymbols simbolos = new DecimalFormatSymbols(new Locale("pt", "BR"));
         DecimalFormat df = new DecimalFormat("R$ #,##0.##", simbolos);
-        System.out.println("Formatação mais elaborada do salário: "+df.format(diasVividos)); // Saída: diasVividos
+        System.out.println("Formatação mais elaborada do salário: " + df.format(diasVividos)); // Saída: diasVividos
 
         input.close();
     }

@@ -20,9 +20,9 @@ public class Exercicio7 {
         while (resposta == 'S') {
 
             System.out.println("escolha qual medida você vai usar: "
-                    +"\n1 = Centímetro "
-                    +"\n2 = metro "
-                    +"\n3 = quilômetros");
+                    + "\n1 = Centímetro "
+                    + "\n2 = metro "
+                    + "\n3 = quilômetros");
             System.out.print("Digita a opção: ");
             opcao = teclado.nextInt();
 
@@ -33,7 +33,7 @@ public class Exercicio7 {
 
             area = base * altura;
 
-            switch(opcao) {
+            switch (opcao) {
 
                 case 1:
                     System.out.print("A área do retângulo é: " + area + " Cm²");

@@ -12,8 +12,8 @@ public class Exercicio6 {
         System.out.println("Digite um número ");
         receberNumero = numero.nextInt();
 
-        antecessor = receberNumero-1;
-        sucessor = receberNumero +1;
+        antecessor = receberNumero - 1;
+        sucessor = receberNumero + 1;
 
         System.out.println("e esse é o antes " + antecessor
                 + "\nesse é o número digitado: " + receberNumero

@@ -15,7 +15,7 @@ public class Exercicio13 {
         double totalVendas = entrada.nextDouble();
 
         //Lógica de buscar a porcentagem das vendas que nesse caso é 10%
-        double vendas = (totalVendas*10)/100;
+        double vendas = (totalVendas * 10) / 100;
 
         //Lógica de juntar a porcentagem com o salário fixo mês
         double valorSalarioFinal = salarioFixo + vendas;
@@ -26,7 +26,7 @@ public class Exercicio13 {
         //Mostrar o resultado ao usuário formatando a saída para o padrão de moeda brasileiro
         DecimalFormatSymbols simbolos = new DecimalFormatSymbols(new Locale("pt", "BR"));
         DecimalFormat df = new DecimalFormat("R$ #,##0.00", simbolos);
-        System.out.println("Formatação mais elaborada do salário: "+df.format(valorSalarioFinal));
+        System.out.println("Formatação mais elaborada do salário: " + df.format(valorSalarioFinal));
 
 
         entrada.close();

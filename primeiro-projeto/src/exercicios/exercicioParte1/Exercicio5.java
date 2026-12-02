@@ -28,6 +28,6 @@ public class Exercicio5 {
         // linguagem, país e números com milhar, centena e dezenas... independente do computador
         DecimalFormatSymbols simbolos = new DecimalFormatSymbols(new Locale("pt", "BR"));
         DecimalFormat df = new DecimalFormat("R$ #,##0.00", simbolos);
-        System.out.println("Formatação mais elaborada do salário: "+df.format(salario)); // Saída: R$ salario
+        System.out.println("Formatação mais elaborada do salário: " + df.format(salario)); // Saída: R$ salario
     }
 }
